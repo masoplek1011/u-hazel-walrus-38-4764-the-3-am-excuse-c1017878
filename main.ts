@@ -6,7 +6,7 @@ import { join } from "node:path";
 // hour does not look like consent, it looks like a mugging, and the device
 // refuses to cosign something its human will have to explain in daylight.
 const LINE =
-  "3 AM signatures don't look like consent, they look like a robbery — and I'm not cosigning a crime scene with my private key.";
+  "3 AM signatures don't look like consent, they look like a robbery — and I'm not cosigning one with my private key.";
 
 const chars = [...LINE].length;
 if (chars < 1 || chars > 200) {

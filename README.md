@@ -6,7 +6,7 @@
 
 A deterministic program that writes one line: the most creative excuse a hardware wallet gives for refusing to sign a transaction at 3 AM.
 
-**3 AM signatures don't look like consent, they look like a robbery — and I'm not cosigning a crime scene with my private key.**
+**3 AM signatures don't look like consent, they look like a robbery — and I'm not cosigning one with my private key.**
 
 The wallet is the only sober party at 3 AM. The blockchain never sleeps, but human judgment does — so a signature at that hour does not look like consent, it looks like a mugging, and the device refuses to put its private key on something its human will have to explain in daylight.
 
